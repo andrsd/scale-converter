@@ -1,0 +1,72 @@
+Screen {
+    align: center top;
+    padding: 1 2;
+    overflow-y: auto;
+}
+
+#main_container {
+    width: 80;
+    max-width: 95%;
+    height: auto;
+}
+
+.form-row {
+    height: auto;
+    margin-bottom: 1;
+}
+
+.horizontal-fields {
+    height: auto;
+    width: 100%;
+}
+
+.field-container {
+    height: auto;
+    width: 1fr;
+    margin-right: 1;
+}
+
+.field-container:last-of-type {
+    margin-right: 0;
+}
+
+.field-label {
+    text-style: bold;
+    color: $accent;
+    margin-bottom: 0;
+    padding-left: 1;
+}
+
+#custom_scale_container {
+    display: none;
+}
+
+#results_frame {
+    border: round $primary;
+    border-title-align: center;
+    padding: 1 2;
+    margin-top: 1;
+    min-height: 8;
+    height: auto;
+}
+
+#summary_text {
+    text-align: center;
+    text-style: bold;
+    color: $success;
+    margin-bottom: 1;
+}
+
+#error_message {
+    text-align: center;
+    color: $error;
+    text-style: bold;
+    display: none;
+    margin-bottom: 1;
+}
+
+#results_table {
+    height: auto;
+    max-height: 12;
+    width: 100%;
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scale-converter"
+version = "0.1.0"
+description = "A unit conversion tool for scale modeling"
+authors = [
+    { name = "Developer" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "textual>=0.50.0",
+]
+
+[project.scripts]
+scale-converter = "scale_converter.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
